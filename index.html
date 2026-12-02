@@ -53,11 +53,65 @@ button{font:inherit;cursor:pointer}
 #sh h3{margin:0 0 2px;text-transform:uppercase}
 label{display:block;font-size:12px;color:var(--mu);margin:10px 0 4px}
 input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:16px system-ui}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{padding:9px 13px;border-radius:99px;border:2px solid transparent;color:#fff;font-weight:700;font-size:14px}
-.chips .on{border-color:var(--tx)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{padding:10px 14px;border-radius:12px;border:2px solid var(--c);background:transparent;color:var(--c);font-weight:700;font-size:14px}
+.chips .on{background:var(--c);color:#fff}.chips .tn.on{color:var(--card)}
+#sh::before{content:"";display:block;width:40px;height:4px;border-radius:4px;background:var(--bd);margin:-6px auto 12px}
+#sh h3{font-size:20px}.sub{color:var(--mu);font-size:13px;margin:2px 0 0}
+.sec{background:var(--bg);border:1px solid var(--bd);border-radius:14px;padding:4px 12px 12px;margin-top:12px}
+.sec input{background:var(--card)}.sec summary{cursor:pointer;font-weight:700;padding:10px 0 4px;list-style:none}.sec summary::after{content:" ▾";color:var(--mu)}
+#fa{font-size:22px;font-weight:800}.qk{display:flex;gap:6px;margin-top:6px}
+#hint{font-size:12px;margin-top:6px;line-height:1.5}.bad{color:#d00;font-weight:700}.mu{color:var(--mu)}
+.err{color:#d00;font-weight:700;font-size:13px;min-height:18px;margin-top:10px}
+.shake{animation:sk .35s}@keyframes sk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 .btns{display:flex;gap:8px;margin-top:16px}.btns button,.btns a{flex:1;padding:12px;border-radius:12px;border:1px solid var(--bd);background:none;color:var(--tx);text-align:center;text-decoration:none;font-weight:600}
 .btns .pri{background:var(--ac);color:#fff;border:0}.btns .wa{background:#25d366;color:#fff;border:0}.del{color:#d00!important}
 h4{margin:14px 0 6px}
+
+/* ===== TAMPILAN BARU ===== */
+body{background:radial-gradient(120% 40% at 50% 0,#ffe3bd55,transparent 60%),var(--bg)}
+.hd{position:relative;overflow:hidden;padding:24px 16px 76px;border-radius:0 0 34px 34px;background:radial-gradient(circle at 88% -10%,#ffe08a66,transparent 45%),linear-gradient(135deg,#ff9a00,#ff5a00 62%,#e03a00);box-shadow:0 14px 34px #ff5a0050}
+.hd::before,.hd::after{content:"";position:absolute;border-radius:50%;background:#ffffff17;pointer-events:none}
+.hd::before{width:190px;height:190px;right:-60px;top:-70px}.hd::after{width:110px;height:110px;right:70px;bottom:-60px}
+.hd>*{position:relative;z-index:1}
+.hd small{font-weight:800;letter-spacing:.16em;font-size:10.5px}
+.hd h1{font-size:19px!important;font-weight:900;letter-spacing:.05em;line-height:1.2;margin-top:4px;text-shadow:0 2px 8px #0003}
+.wrap{margin-top:-54px;position:relative;z-index:2}
+.card{border-radius:22px;padding:16px;box-shadow:0 14px 34px #00000020;border:1px solid #ffffff55}
+.nav b{font-size:21px;font-weight:900;letter-spacing:.01em}
+.nav button{width:44px;height:44px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;font-size:24px;box-shadow:0 6px 14px #ff6a0055}
+.nav button:active{transform:scale(.92)}
+.bar{height:14px;border-radius:14px;margin:14px 0 10px;background:var(--bd)}
+.bar i{border-radius:14px;box-shadow:0 0 12px #ff6a0099;background:linear-gradient(90deg,#ffb000,var(--ac2));transition:width .6s}
+.sum{font-size:11px;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+.sum b{font-size:18px;font-weight:900;letter-spacing:0;text-transform:none;margin-bottom:1px}
+.card .sm{border-radius:99px;padding:8px 14px;font-weight:700;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;border:0;box-shadow:0 4px 12px #ff6a0044}
+.tabs{border-radius:18px;padding:5px;box-shadow:var(--sh)}
+.tabs button{border-radius:14px;padding:11px;font-weight:700}.tabs .on{box-shadow:0 6px 14px #ff6a0055}
+#q{border-radius:16px;padding:13px 16px;border:2px solid var(--bd);box-shadow:var(--sh)}#q:focus{outline:0;border-color:var(--ac)}
+.row{gap:10px;margin-bottom:10px}
+.no{width:36px;border-radius:14px;font-size:15px;background:linear-gradient(160deg,#ffb000,var(--ac2));box-shadow:0 5px 12px #ff6a0044}
+.nm{border-radius:16px;padding:10px 12px;font-size:16px;font-weight:900;box-shadow:var(--sh)}
+.nm small{font-weight:700}
+.st{position:relative;overflow:hidden;border:0;border-radius:16px;font-size:14px;font-weight:900;letter-spacing:.02em;text-shadow:0 1px 3px #0005;box-shadow:0 6px 16px #00000030;transition:transform .12s}
+.st::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#ffffff38,#0000 58%);pointer-events:none}
+.st:active{transform:scale(.97)}.st small{font-weight:700;margin-top:2px}
+@keyframes p{50%{box-shadow:0 0 0 6px #ff2b2b66,0 6px 16px #00000030}}
+.leg{gap:7px;margin:10px 0 16px}.leg span{border:1px solid #ffffff40;padding:5px 12px;font-size:11.5px;box-shadow:0 3px 8px #0002}
+.btn{border-radius:16px;padding:15px;font-size:15px}
+.btn:not(.pri){border:2px dashed var(--ac);color:var(--ac);background:#ff93000d}
+.btn.pri{box-shadow:0 8px 20px #ff6a0055;font-weight:800}
+.warn{position:relative;overflow:hidden;font-size:14.5px;white-space:nowrap;padding:18px 10px;border-radius:18px;border:2px solid #ffe60088;background:repeating-linear-gradient(45deg,#d80000 0 16px,#b40000 16px 32px);box-shadow:0 10px 26px #e0000055;text-shadow:0 2px 4px #0006;animation:wg 2.4s ease-in-out infinite}
+.warn::before{content:"⏰ "}
+@keyframes wg{50%{box-shadow:0 10px 34px #ff2b2b99}}
+.acc{position:relative;overflow:hidden;border:0;border-radius:20px;padding:16px 16px 16px 18px;color:#fff;margin-bottom:12px;background:var(--c);background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 52%,#000));box-shadow:0 10px 24px color-mix(in srgb,var(--c) 45%,transparent)}
+.acc::after{content:"";position:absolute;right:-34px;top:-34px;width:130px;height:130px;border-radius:50%;background:#ffffff1a;pointer-events:none}
+.acc>*{position:relative;z-index:1}
+.acc small{color:#ffffffd0;font-weight:600;font-size:12px}
+.acc b{color:#fff;font-size:18px;font-weight:800;letter-spacing:.02em;font-variant-numeric:tabular-nums;text-shadow:0 2px 6px #0003}
+.acc .sm{background:#ffffff2e;color:#fff;border:1px solid #ffffff66;border-radius:99px;padding:9px 16px;font-weight:800;backdrop-filter:blur(4px)}
+.acc .sm:active{background:#ffffff55}
+#sh{border-radius:26px 26px 0 0}
+@media (prefers-reduced-motion:reduce){.warn,.late{animation:none}}
 </style><link rel="manifest" href="manifest.json"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiA+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnYiIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJkMTc2MCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBkMDgyMiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJndyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIwIiB5MT0iMTQiIHgyPSIwIiB5Mj0iNDgiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZDAwMCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmNmEwMCIvPjwvbGluZWFyR3JhZGllbnQ+PGZpbHRlciBpZD0iZ2wiIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjIuNCIvPjwvZmlsdGVyPjxnIGlkPSJ3Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZ3cpIiBzdHJva2Utd2lkdGg9IjYuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMjUuOTYgMjUuOTYgQTM0IDM0IDAgMCAxIDc0LjA0IDI1Ljk2Ii8+PHBhdGggZD0iTTMzLjAzIDMzLjAzIEEyNCAyNCAwIDAgMSA2Ni45NyAzMy4wMyIvPjxwYXRoIGQ9Ik00MC4xIDQwLjEgQTE0IDE0IDAgMCAxIDU5LjkgNDAuMSIvPjwvZz48cGF0aCBkPSJNNTYgNDYgTDM4IDY4IEw0OSA2OCBMNDQgODggTDY0IDYwIEw1MiA2MCBMNjAgNDZaIiBmaWxsPSIjZmZlOTRkIiBzdHJva2U9IiNmZmYzYTAiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0idXJsKCNnYikiLz48dXNlIGhyZWY9IiN3IiBmaWx0ZXI9InVybCgjZ2wpIiBvcGFjaXR5PSIuNzUiLz48dXNlIGhyZWY9IiN3Ii8+PC9zdmc+"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#f59300"></head><body>
 <div class="hd"><div style="display:flex;gap:12px;align-items:center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="54" height="54" style="border-radius:15px;flex:none;box-shadow:0 2px 10px #0006"><defs><linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d1760"/><stop offset="1" stop-color="#0d0822"/></linearGradient><linearGradient id="gw" gradientUnits="userSpaceOnUse" x1="0" y1="14" x2="0" y2="48"><stop offset="0" stop-color="#ffd000"/><stop offset="1" stop-color="#ff6a00"/></linearGradient><filter id="gl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.4"/></filter><g id="w"><g fill="none" stroke="url(#gw)" stroke-width="6.5" stroke-linecap="round"><path d="M25.96 25.96 A34 34 0 0 1 74.04 25.96"/><path d="M33.03 33.03 A24 24 0 0 1 66.97 33.03"/><path d="M40.1 40.1 A14 14 0 0 1 59.9 40.1"/></g><path d="M56 46 L38 68 L49 68 L44 88 L64 60 L52 60 L60 46Z" fill="#ffe94d" stroke="#fff3a0" stroke-width="1.2" stroke-linejoin="round"/></g></defs><rect width="100" height="100" fill="url(#gb)"/><use href="#w" filter="url(#gl)" opacity=".75"/><use href="#w"/></svg><div style="min-width:0"><small>TAGIHAN INTERNET</small> <small id="md" style="background:#0003;padding:2px 8px;border-radius:99px;margin-left:6px"></small><h1 style="user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent">IURAN WIFI NORTH JOENSTONE</h1></div></div></div>
 <div class="wrap">
@@ -74,8 +128,10 @@ var M={t:['Tunai','#111111'],c:['BCA','#1228d8'],r:['BRI','#2f6fd6'],s:['SeaBank
 var BLN=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
 var SEED=[['Bu Tatik','r29/8','r20','r20/10'],['Amel','t11','r11','r3'],['Aqila','t12','t10','-'],['Lana','t5','t3','t4'],['Deyun','t13','t27','t27/10'],['Jaya','t11','t11','-'],['Zamzar','t11','t13','-'],['Pak Tul','g','t16','-'],['Orchid','r10','r12','r6'],['Abim','t10','r11','-'],['Aldo','t6','r6','r5'],['MB Nur','t12','t5','-']];
 var ACC0=[{b:'BCA',n:'0190783031',o:'Guruh A.W'},{b:'SeaBank (BKE)',n:'901720417328',o:'Guruh A.W'},{b:'SeaBank (BKE)',n:'901568541809',o:'Mu’dimah'},{b:'BRI',n:'0051-01-042803-50-8',o:''},{b:'Shopee',n:'082234398500',o:'sejak 2017'}];
-var KEY='wifi_nj_v2',S,cur,tab='t',edit=null,sel='-',now=new Date(),EDIT=false,tm;
+var ntouch=false,KEY='wifi_nj_v2',S,cur,tab='t',edit=null,sel='-',now=new Date(),EDIT=false,tm;
 var $=function(i){return document.getElementById(i)};
+function fmt(n){return n?String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.'):''}
+function num(v){return +String(v==null?'':v).replace(/\D/g,'')||0}
 function pad(n){return n<10?'0'+n:''+n}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function rp(n){return 'Rp'+(n||0).toLocaleString('id-ID')}
@@ -97,7 +153,7 @@ function syncCard(){return '<div class="card"><h4 style="margin-top:0">Sinkronis
 var IPD={'BU TATIK':['192.168.87.125',0],'AMEL':['233',1],'AQILA':['30',0],'LANA':['130',0],'DEYUN':['50',0],'JAYA':['120:8080',0],'ZAMZAR':['115',0],'PAK TUL':['90',0],'ORCHID':['160',0],'ABIM':['110',0],'ALDO':['60',0],'MB NUR':['18',1]};
 function mig(){S.ipBase=S.ipBase||'192.168.87.';S.cust.forEach(function(c){if(c.ip===undefined&&IPD[c.name]){c.ip=IPD[c.name][0];c.rnd=!!IPD[c.name][1]}})}
 function ipUrl(c){var v=(c.ip||'').trim();if(!v)return '';if(/^\d{1,3}(:\d+)?$/.test(v))v=S.ipBase+v;return /^https?:/.test(v)?v:'http://'+v}
-function nm(c,ar){var u=EDIT?ipUrl(c):'',t=u?'a':'div',at=u?' href="'+esc(u)+'" target="_blank" rel="noopener"':' data-a="'+(EDIT?'ed':'hist')+'" data-i="'+c.id+'"';return '<'+t+' class="nm"'+at+'>'+esc(c.name)+(u?'<small class="ip">🌐 '+esc(u.replace(/^https?:\/\//,''))+(c.rnd?' · acak':'')+'</small>':'')+(ar.length&&!(!EDIT&&S.hide)?'<small>Tunggakan '+ar.length+' bln · '+rp(ar.length*c.fee)+'</small>':'')+'</'+t+'>'}
+function nm(c,ar){var u=EDIT?ipUrl(c):'',t=u?'a':'div',at=u?' href="'+esc(u)+'" target="_blank" rel="noopener"':' data-a="'+(EDIT?'ed':'hist')+'" data-i="'+c.id+'"';return '<'+t+' class="nm"'+at+'>'+esc(c.name)+(u?'<small class="ip">🌐 '+esc(u.replace(/^https?:\/\//,''))+(c.rnd?' · acak':'')+'</small>':'')+(ar.length&&!(!EDIT&&S.hide)?'<small>Tunggakan '+ar.length+' bln · '+rp(owed(c,ar))+'</small>':'')+'</'+t+'>'}
 function load(){load0();mig()}
 function load0(){try{S=JSON.parse($('data').textContent)}catch(e){S=null}if(!S||!S.cust)S=seed();if(EDIT){try{var L=JSON.parse(localStorage.getItem(KEY));if(L&&L.cust&&L.pay)S=L}catch(e){}}}
 function build(){var c=document.documentElement.cloneNode(true);['mt','sm','tabs','main','sh','bn','md'].forEach(function(i){c.querySelector('#'+i).innerHTML=''});c.querySelector('#pb').removeAttribute('style');c.querySelector('#ov').removeAttribute('style');c.querySelector('#data').textContent=JSON.stringify(S).replace(/</g,'\\u003c');c.querySelector('#cfg').textContent=JSON.stringify(CFG);return '<!DOCTYPE html>\n'+c.outerHTML}
@@ -108,74 +164,98 @@ function due(k){var p=k.split('-');return new Date(+p[0],+p[1]-1,11)}
 function isLate(k){return now>=due(k)}
 function cust(id){return S.cust.filter(function(x){return x.id===id})[0]}
 function pay(id,k){return S.pay[id+'|'+(k||cur)]}
-function paid(p){return p&&p.m!=='g'&&p.m!=='-'}
+var PART='#8e24aa';
+function hasM(p){return !!p&&p.m!=='g'&&p.m!=='-'}
+function paid(p){return hasM(p)&&!p.part}
+function sb(k){return BLN[+k.split('-')[1]-1].slice(0,3)}
+function nextK(k){var q=k.split('-'),d=new Date(+q[0],+q[1],1);return d.getFullYear()+'-'+pad(d.getMonth()+1)}
+function owed(c,ks){var n=0;ks.forEach(function(k){var p=pay(c.id,k);n+=c.fee-(hasM(p)?(p.a||0):0)});return Math.max(0,n)}
+function totalOf(c,k){var p=pay(c.id,k),t=hasM(p)?(p.a||0):0;Object.keys(S.pay).forEach(function(x){var r=S.pay[x];if(x.indexOf(c.id+'|')===0&&r.o===k)t+=r.a||0});return t}
+function plan(c,k,A,m,d){var out=[],fee=c.fee||S.fee||60000,kk=k,g=0;
+while(A>0&&g++<120){var ex=pay(c.id,kk);if(kk!==k&&hasM(ex)&&ex.o!==k){kk=nextK(kk);continue}
+var ch=Math.min(A,fee),r={m:m,d:d,a:ch};if(ch<fee)r.part=1;if(kk!==k)r.o=k;out.push([kk,r]);A-=ch;kk=nextK(kk)}
+return out}
+function applyPay(c,k,m,d,A){Object.keys(S.pay).forEach(function(x){if(x.indexOf(c.id+'|')===0&&S.pay[x].o===k)delete S.pay[x]});delete S.pay[c.id+'|'+k];
+if(m==='-')return;if(m==='g'){S.pay[c.id+'|'+k]={m:'g',d:'',a:0};return}
+plan(c,k,A,m,d).forEach(function(x){S.pay[c.id+'|'+x[0]]=x[1]})}
+function err(m,sh){var e=$('err');if(!e)return;e.textContent=m;if(sh){var c=$('chips');if(c){c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake')}}}
+function hint(){var el=$('hint'),c=edit?cust(edit):null;if(!el||!c)return;err('');
+if(sel==='-'){el.innerHTML=ntouch?'<span class="bad">⚠ Pilih pembayaran via apa dulu</span>':(hasM(pay(c.id,cur))?'<span class="mu">Pembayaran bulan ini akan dihapus (jadi belum bayar)</span>':'');return}
+if(sel==='g'){el.innerHTML='';return}
+var pl=plan(c,cur,num($('fa').value),sel,'');if(pl.length<2&&!(pl[0]&&pl[0][1].part)){el.innerHTML='';return}
+el.innerHTML='Akan dicatat: '+pl.map(function(x){return '<b>'+ml(x[0])+'</b> '+rp(x[1].a)+(x[1].part?' <span style="color:'+PART+';font-weight:700">(sisa, kurang '+rp(c.fee-x[1].a)+')</span>':' ✓')}).join(' · ')}
 function arrears(c){var n=0,keys=[],y=+S.start.split('-')[0],m=+S.start.split('-')[1],k;for(;;){k=y+'-'+pad(m);if(k>now.getFullYear()+'-'+pad(now.getMonth()+1))break;if(isLate(k)&&!paid(pay(c.id,k)))keys.push(k);m++;if(m>12){m=1;y++}}return keys}
 function colr(a){var s=(a.b||'').toLowerCase();return s.indexOf('bca')>-1?'#1228d8':s.indexOf('bri')>-1?'#2f6fd6':s.indexOf('sea')>-1?'#f59300':s.indexOf('shopee')>-1?'#ee4d2d':'#7c4dff'}
 function accTxt(){return S.acc.map(function(a){return '• '+a.b+' '+a.n+(a.o?' a.n. '+a.o:'')}).join('\n')}
-function msg(c){var ar=arrears(c),tot=(ar.length||1)*c.fee;return 'Halo '+c.name+', mengingatkan tagihan WiFi North Joenstone '+(ar.length>1?'('+ar.length+' bulan: '+ar.map(ml).join(', ')+')':ml(cur))+' sebesar '+rp(ar.length>1?tot:c.fee)+'. Pembayaran paling lambat tgl 10.\n\nTransfer ke:\n'+accTxt()+'\n\nTerima kasih 🙏'}
+function msg(c){var ar=arrears(c),tot=ar.length?owed(c,ar):c.fee;return 'Halo '+c.name+', mengingatkan tagihan WiFi North Joenstone '+(ar.length>1?'('+ar.length+' bulan: '+ar.map(ml).join(', ')+')':ml(cur))+' sebesar '+rp(tot)+'. Pembayaran paling lambat tgl 10.\n\nTransfer ke:\n'+accTxt()+'\n\nTerima kasih 🙏'}
 function wa(c){var p=(c.phone||'').replace(/\D/g,'');if(p[0]==='0')p='62'+p.slice(1);return 'https://wa.me/'+p+'?text='+encodeURIComponent(msg(c))}
 function copy(t,b){var ok=false;try{var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity=0;document.body.appendChild(x);x.select();ok=document.execCommand('copy');x.remove()}catch(e){}if(!ok){try{navigator.clipboard.writeText(t);ok=true}catch(e){}}if(b){var o=b.textContent;b.textContent=ok?'Tersalin ✓':'Gagal';setTimeout(function(){b.textContent=o},1400)}}
 function rowsHtml(){var HD=!EDIT&&S.hide,o='',q=Q.trim().toUpperCase();S.cust.forEach(function(c,i){if(q&&c.name.indexOf(q)<0)return;var p=pay(c.id),m=p?p.m:'-',late=!paid(p)&&m!=='g'&&isLate(cur),ar=arrears(c);
-var tx=paid(p)?(HD?'✓ LUNAS':rp(p.a))+(p.d?' · Tgl '+fd(p.d):''):m==='g'?'TIDAK BAYAR':late?'⚠ TELAT':'BELUM BAYAR';
-o+='<div class="row"><div class="no">'+(i+1)+'</div>'+nm(c,ar)+'<button class="st'+(late?' late':'')+'" style="background:'+M[m][1]+'" data-a="'+(EDIT?'st':'hist')+'" data-i="'+c.id+'">'+tx+(paid(p)?'<small>'+M[m][0]+'</small>':'')+'</button></div>'});return o||'<p style="color:var(--mu);text-align:center">Nama tidak ditemukan</p>'}
+var pt=hasM(p)&&p.part,tx=hasM(p)?(pt?(HD?'◐ BELUM LUNAS':rp(p.a)+' · SISA'):(HD?'✓ LUNAS':rp(p.a)))+(p.d?' · Tgl '+fd(p.d):''):m==='g'?'TIDAK BAYAR':late?'⚠ TELAT':'BELUM BAYAR',sm=hasM(p)?(pt&&!HD?'kurang '+rp(c.fee-p.a)+' · ':'')+M[m][0]+(p.o?' · ↪ dari '+sb(p.o):''):'';
+o+='<div class="row"><div class="no">'+(i+1)+'</div>'+nm(c,ar)+'<button class="st'+(late?' late':'')+'" style="background:'+(pt?PART:M[m][1])+'" data-a="'+(EDIT?'st':'hist')+'" data-i="'+c.id+'">'+tx+(sm?'<small>'+sm+'</small>':'')+'</button></div>'});return o||'<p style="color:var(--mu);text-align:center">Nama tidak ditemukan</p>'}
 function hist(id){var c=cust(id),HD=!EDIT&&S.hide,y=+(S.start||'2026-09').split('-')[0],m=+(S.start||'2026-09').split('-')[1],cn=now.getFullYear()+'-'+pad(now.getMonth()+1),r=[],h='';
 for(;;){var k=y+'-'+pad(m);if(k>cn)break;r.unshift(k);m++;if(m>12){m=1;y++}}
-r.forEach(function(k){var p=pay(c.id,k),mm=p?p.m:'-',late=!paid(p)&&mm!=='g'&&isLate(k);h+='<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--bd)"><span>'+ml(k)+'</span><span style="background:'+M[mm][1]+';color:#fff;border-radius:8px;padding:4px 10px;font-size:13px;font-weight:700">'+(paid(p)?(HD?'✓ LUNAS':rp(p.a))+(p.d?' · '+fd(p.d):'')+' · '+M[mm][0]:mm==='g'?'TIDAK BAYAR':late?'⚠ TELAT':'BELUM BAYAR')+'</span></div>'});
+r.forEach(function(k){var p=pay(c.id,k),mm=p?p.m:'-',late=!paid(p)&&mm!=='g'&&isLate(k),pt=hasM(p)&&p.part;h+='<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--bd)"><span>'+ml(k)+'</span><span style="background:'+(pt?PART:M[mm][1])+';color:#fff;border-radius:8px;padding:4px 10px;font-size:13px;font-weight:700">'+(hasM(p)?(pt?(HD?'◐ BELUM LUNAS':rp(p.a)+' · SISA, kurang '+rp(c.fee-p.a)):(HD?'✓ LUNAS':rp(p.a)))+(p.d?' · '+fd(p.d):'')+' · '+M[mm][0]+(p.o?' · ↪ dari '+sb(p.o):''):mm==='g'?'TIDAK BAYAR':late?'⚠ TELAT':'BELUM BAYAR')+'</span></div>'});
 sheet('<h3>'+esc(c.name)+'</h3><p style="color:var(--mu);font-size:13px;margin:2px 0 6px">Riwayat pembayaran</p>'+h+'<div class="btns"><button data-a="cl">Tutup</button></div>')}
 function accSheet(){sheet('<h3>Rekening pembayaran</h3><p style="color:var(--mu);font-size:13px;margin:2px 0 8px">Bayar paling lambat tgl 10</p>'+S.acc.map(function(a,i){return '<div class="acc" style="--c:'+colr(a)+'"><div><small>Via '+esc(a.b)+(a.o?' · '+esc(a.o):'')+'</small><b>'+esc(a.n)+'</b></div><button class="sm" data-a="cp" data-i="'+i+'">Salin</button></div>'}).join('')+'<div class="btns"><button data-a="cl">Tutup</button></div>')}
-document.addEventListener('input',function(e){if(e.target.id==='q'){Q=e.target.value;$('rows').innerHTML=rowsHtml()}});
+document.addEventListener('input',function(e){if(e.target.id==='fa'||e.target.id==='ff'||e.target.id==='fee'){var vv=num(e.target.value);e.target.value=fmt(vv)}if(e.target.id==='fa'){ntouch=true;hint()}if(e.target.id==='q'){Q=e.target.value;$('rows').innerHTML=rowsHtml()}});
 function render(){
-var HD=!EDIT&&S.hide;if(!EDIT&&(tab==='p'||tab==='v'))tab='t';if(HD&&tab==='r')tab='t';badge();$('bn').innerHTML=EDIT&&dirty()?'<div class="card" style="border-color:#f59300"><b>Ada perubahan belum dibagikan</b><p style="margin:4px 0 8px;color:var(--mu);font-size:13px">Pelanggan masih melihat versi lama. Ekspor, lalu unggah ulang file ke hosting.</p><button class="btn pri" data-a="exp" style="border:0;margin:0">Ekspor versi lihat</button></div>':'';$('mt').textContent=ml(cur);var tot=0,np=0,tg=0;S.cust.forEach(function(c){var p=pay(c.id);tg+=c.fee;if(paid(p)){np++;tot+=p.a||0}});
+var HD=!EDIT&&S.hide;if(!EDIT&&(tab==='p'||tab==='v'))tab='t';if(HD&&tab==='r')tab='t';badge();$('bn').innerHTML=EDIT&&dirty()?'<div class="card" style="border-color:#f59300"><b>Ada perubahan belum dibagikan</b><p style="margin:4px 0 8px;color:var(--mu);font-size:13px">Pelanggan masih melihat versi lama. Ekspor, lalu unggah ulang file ke hosting.</p><button class="btn pri" data-a="exp" style="border:0;margin:0">Ekspor versi lihat</button></div>':'';$('mt').textContent=ml(cur);var tot=0,np=0,tg=0;S.cust.forEach(function(c){var p=pay(c.id);tg+=c.fee;if(hasM(p)){tot+=p.a||0;if(paid(p))np++}});
 $('pb').style.width=(tg?Math.min(100,tot/tg*100):0)+'%';
 $('sm').innerHTML=HD?'<span><b>'+np+' / '+S.cust.length+'</b>sudah bayar</span><span style="text-align:right"><b>'+(S.cust.length-np)+'</b>belum bayar</span>':'<span><b>'+rp(tot)+'</b>terkumpul</span><span><b>'+np+' / '+S.cust.length+'</b>sudah bayar</span><span style="text-align:right"><b>'+rp(Math.max(0,tg-tot))+'</b>sisa target</span>';
 $('tabs').innerHTML=[['t','Tagihan']].concat(HD?[]:[['r','Rekap']]).concat(EDIT?[['v','Riwayat'],['p','Pengaturan']]:[]).map(function(x){return '<button data-a="tab" data-v="'+x[0]+'" class="'+(tab===x[0]?'on':'')+'">'+x[1]+'</button>'}).join('');
 var h='';
 if(tab==='t'){h+='<input id="q" style="margin-bottom:10px" placeholder="🔍 Cari nama pelanggan" value="'+esc(Q)+'"><div id="rows">'+rowsHtml()+'</div>';
 if(EDIT)h+='<button class="btn" data-a="new">+ TAMBAH PELANGGAN</button><button class="btn pri" data-a="bill" style="border:0">Salin pesan tagihan (yang belum bayar)</button>';
-h+='<div class="leg">'+Object.keys(M).map(function(k){return '<span style="background:'+M[k][1]+'">'+M[k][0]+'</span>'}).join('')+'</div><div class="warn">PEMBAYARAN PALING LAMBAT TGL 10</div>';
+h+='<div class="leg">'+Object.keys(M).map(function(k){return '<span style="background:'+M[k][1]+'">'+M[k][0]+'</span>'}).join('')+'<span style="background:'+PART+'">Sisa / kurang</span></div><div class="warn">PEMBAYARAN PALING LAMBAT TGL 10</div>';
 h+=S.acc.map(function(a,i){return '<div class="acc" style="--c:'+colr(a)+'"><div><small>Via '+esc(a.b)+(a.o?' · '+esc(a.o):'')+'</small><b>'+esc(a.n)+'</b></div><button class="sm" data-a="cp" data-i="'+i+'">Salin</button></div>'}).join('')}
-if(tab==='r'){var by={},cnt={};S.cust.forEach(function(c){var p=pay(c.id);if(paid(p)){by[p.m]=(by[p.m]||0)+(p.a||0);cnt[p.m]=(cnt[p.m]||0)+1}});
+if(tab==='r'){var by={},cnt={};S.cust.forEach(function(c){var p=pay(c.id);if(hasM(p)){by[p.m]=(by[p.m]||0)+(p.a||0);cnt[p.m]=(cnt[p.m]||0)+1}});
 h+='<div class="card"><h4 style="margin-top:0">Pemasukan per metode · '+ml(cur)+'</h4>';
 var mx=Math.max.apply(null,Object.keys(by).map(function(k){return by[k]}).concat([1]));
 Object.keys(M).filter(function(k){return k!=='g'&&k!=='-'}).forEach(function(k){h+='<div class="rk"><div><span>'+M[k][0]+' ('+(cnt[k]||0)+')</span><b>'+rp(by[k])+'</b></div><div class="bar"><i style="width:'+((by[k]||0)/mx*100)+'%;background:'+M[k][1]+'"></i></div></div>'});
-h+='</div><div class="card"><h4 style="margin-top:0">Tunggakan</h4>';var any=false;S.cust.forEach(function(c){var a=arrears(c);if(a.length){any=true;h+='<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--bd)"><b>'+esc(c.name)+'</b><span style="color:#e00000">'+a.length+' bln · '+rp(a.length*c.fee)+'</span></div>'}});if(!any)h+='<span style="color:var(--mu)">Tidak ada tunggakan 🎉</span>';h+='</div>'}
+h+='</div><div class="card"><h4 style="margin-top:0">Tunggakan</h4>';var any=false;S.cust.forEach(function(c){var a=arrears(c);if(a.length){any=true;h+='<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--bd)"><b>'+esc(c.name)+'</b><span style="color:#e00000">'+a.length+' bln · '+rp(owed(c,a))+'</span></div>'}});if(!any)h+='<span style="color:var(--mu)">Tidak ada tunggakan 🎉</span>';h+='</div>'}
 if(tab==='p'){h+=syncCard();h+='<div class="card"><label style="display:flex;gap:10px;align-items:center;margin:0;color:var(--tx)"><input type="checkbox" id="hide" style="width:auto"'+(S.hide?' checked':'')+'>Sembunyikan nominal &amp; tunggakan dari pelanggan</label></div>';h+='<div class="card"><h4 style="margin-top:0">Bagikan ke pelanggan</h4><p style="color:var(--mu);font-size:13px;margin:0 0 8px">1. Ketuk Ekspor, file index.html terunduh.<br>2. Unggah file itu ke hosting, link tetap sama.<br>3. Bagikan link ke pelanggan (hanya lihat).</p><button class="btn pri" data-a="exp" style="border:0">Ekspor versi lihat</button><button class="btn" data-a="out">Keluar mode edit</button></div><div class="card"><h4 style="margin-top:0">Rekening pembayaran</h4>'+S.acc.map(function(a,i){return '<div class="acc" style="--c:'+colr(a)+'"><div><small>'+esc(a.b)+(a.o?' · '+esc(a.o):'')+'</small><b style="font-size:15px">'+esc(a.n)+'</b></div><button class="sm" data-a="ea" data-i="'+i+'">Edit</button></div>'}).join('')+'<button class="btn" data-a="na">+ Tambah rekening</button></div>';
-h+='<div class="card"><h4 style="margin-top:0">Tarif default pelanggan baru</h4><input id="fee" type="number" inputmode="numeric" value="'+S.fee+'"></div><div class="card"><h4 style="margin-top:0">Awalan IP jaringan</h4><p style="color:var(--mu);font-size:13px;margin:0 0 8px">Dipakai bila IP pelanggan hanya ditulis angka terakhirnya. Tautan IP hanya berfungsi saat HP tersambung ke WiFi yang sama.</p><input id="ipb" value="'+esc(S.ipBase)+'"></div>';
+h+='<div class="card"><h4 style="margin-top:0">Tarif default pelanggan baru</h4><input id="fee" inputmode="numeric" autocomplete="off" value="'+fmt(S.fee)+'"></div><div class="card"><h4 style="margin-top:0">Awalan IP jaringan</h4><p style="color:var(--mu);font-size:13px;margin:0 0 8px">Dipakai bila IP pelanggan hanya ditulis angka terakhirnya. Tautan IP hanya berfungsi saat HP tersambung ke WiFi yang sama.</p><input id="ipb" value="'+esc(S.ipBase)+'"></div>';
 h+='<div class="card"><h4 style="margin-top:0">Backup &amp; Restore</h4><p style="color:var(--mu);font-size:13px;margin:0 0 8px">Salin data, simpan di catatan/WhatsApp. Untuk memulihkan, tempel di kolom bawah.</p><button class="btn pri" data-a="bk" style="border:0">Salin data backup</button><textarea id="rs" rows="3" placeholder="Tempel data backup di sini"></textarea><button class="btn" data-a="rest" style="margin-top:8px">Pulihkan dari data tempelan</button></div>'}
 if(tab==='v')h+=visHtml();
 $('main').innerHTML=h}
-function chips(){return Object.keys(M).map(function(k){return '<button data-a="chip" data-m="'+k+'" style="background:'+M[k][1]+'" class="'+(k===sel?'on':'')+'">'+M[k][0]+'</button>'}).join('')}
+function chips(){return Object.keys(M).filter(function(k){return k!=='-'}).map(function(k){return '<button data-a="chip" data-m="'+k+'" style="--c:'+(k==='t'?'var(--tx)':M[k][1])+'" class="'+(k==='t'?'tn ':'')+(k===sel?'on':'')+'">'+(k===sel?'✓ ':'')+M[k][0]+'</button>'}).join('')}
 function sheet(h){$('sh').innerHTML=h;$('ov').style.display='flex'}
 function closeS(){$('ov').style.display='none'}
-function openC(id){edit=id;var c=id?cust(id):{name:'',fee:S.fee,phone:''},p=id?pay(id):null;sel=p?p.m:'-';
+function openC(id){edit=id;ntouch=false;var c=id?cust(id):{name:'',fee:S.fee,phone:''},p=id?pay(id):null;sel=p?p.m:'-';
 var dv=p&&p.d?p.d:now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
-var h='<h3>'+(id?esc(c.name):'Pelanggan baru')+'</h3><label>Nama</label><input id="fn" value="'+esc(c.name)+'" style="text-transform:uppercase"><label>No. WhatsApp</label><input id="fp" inputmode="tel" value="'+esc(c.phone)+'" placeholder="08xxxxxxxxxx"><label>IP / alamat (angka terakhir saja juga boleh)</label><input id="fi" value="'+esc(c.ip||'')+'" placeholder="192.168.87.125 atau 125"><label style="display:flex;gap:8px;align-items:center;color:var(--tx)"><input type="checkbox" id="fr" style="width:auto"'+(c.rnd?' checked':'')+'>IP acak (berubah-ubah)</label><label>Tarif per bulan (Rp)</label><input id="ff" type="number" inputmode="numeric" value="'+c.fee+'">';
-if(id)h+='<button class="btn pri" data-a="quick" style="border:0;margin:12px 0 0">✓ Lunas hari ini ('+M[S.lm||'t'][0]+')</button><label>Pembayaran '+ml(cur)+'</label><div class="chips">'+chips()+'</div><label>Tanggal bayar</label><input type="date" id="fdt" value="'+dv+'"><label>Nominal (Rp)</label><input type="number" id="fa" inputmode="numeric" value="'+(p&&p.a?p.a:c.fee)+'">';
-h+='<div class="btns">'+(id?'<button class="del" data-a="dc">Hapus</button><a class="wa" target="_blank" rel="noopener" href="'+wa(c)+'">WhatsApp</a>':'')+'<button data-a="cl">Batal</button><button class="pri" data-a="sv">Simpan</button></div>';sheet(h)}
+var h='<h3>'+(id?esc(c.name):'Pelanggan baru')+'</h3>';
+if(id)h+='<p class="sub">Iuran '+ml(cur)+' · '+rp(c.fee)+'</p><div class="sec"><label>Bayar via</label><div class="chips" id="chips">'+chips()+'</div><label>Nominal (Rp)</label><input id="fa" inputmode="numeric" autocomplete="off" value="'+fmt(p&&p.a?totalOf(c,cur):c.fee)+'"><div class="qk"><button class="sm" data-a="qa" data-v="'+c.fee+'">'+fmt(c.fee)+'</button><button class="sm" data-a="qa" data-v="'+c.fee*2+'">'+fmt(c.fee*2)+' (2 bln)</button></div><div id="hint"></div><label>Tanggal bayar</label><input type="date" id="fdt" value="'+dv+'"></div>';
+h+='<details class="sec"'+(id?'':' open')+'><summary>Data pelanggan</summary><label>Nama</label><input id="fn" value="'+esc(c.name)+'" style="text-transform:uppercase"><label>No. WhatsApp</label><input id="fp" inputmode="tel" value="'+esc(c.phone)+'" placeholder="08xxxxxxxxxx"><label>IP / alamat (angka terakhir saja juga boleh)</label><input id="fi" value="'+esc(c.ip||'')+'" placeholder="192.168.87.125 atau 125"><label style="display:flex;gap:8px;align-items:center;color:var(--tx)"><input type="checkbox" id="fr" style="width:auto"'+(c.rnd?' checked':'')+'>IP acak (berubah-ubah)</label><label>Tarif per bulan (Rp)</label><input id="ff" inputmode="numeric" autocomplete="off" value="'+fmt(c.fee)+'"></details>';
+h+='<div class="err" id="err"></div><div class="btns"><button data-a="cl">Batal</button><button class="pri" data-a="sv">Simpan</button></div>';
+if(id)h+='<div class="btns" style="margin-top:8px"><a class="wa" target="_blank" rel="noopener" href="'+wa(c)+'">WhatsApp</a><button class="del" data-a="dc">Hapus pelanggan</button></div>';
+sheet(h);hint()}
 function openA(i){edit=i;var a=i==null?{b:'',n:'',o:''}:S.acc[i];sheet('<h3>'+(i==null?'Rekening baru':'Edit rekening')+'</h3><label>Bank / platform</label><input id="ab" value="'+esc(a.b)+'" placeholder="BCA, BRI, SeaBank, Shopee..."><label>Nomor</label><input id="an" value="'+esc(a.n)+'"><label>Atas nama (opsional)</label><input id="ao" value="'+esc(a.o)+'"><div class="btns">'+(i==null?'':'<button class="del" data-a="da">Hapus</button>')+'<button data-a="cl">Batal</button><button class="pri" data-a="sa">Simpan</button></div>')}
 document.addEventListener('click',function(e){var t=e.target.closest('[data-a]');if(!t){if(e.target.id==='ov')closeS();return}var a=t.dataset.a;if(!EDIT&&a!=='mv'&&a!=='tab'&&a!=='cp'&&a!=='hist'&&a!=='acc'&&a!=='cl'&&a!=='login')return;
 if(a==='mv'){var p=cur.split('-'),d=new Date(+p[0],+p[1]-1+ +t.dataset.n,1);cur=d.getFullYear()+'-'+pad(d.getMonth()+1);render()}
 else if(a==='tab'){tab=t.dataset.v;render();if(tab==='v')loadVisits()}
 else if(a==='st'||a==='ed')openC(t.dataset.i);
 else if(a==='new')openC(null);else if(a==='na')openA(null);else if(a==='ea')openA(+t.dataset.i);
-else if(a==='chip'){sel=t.dataset.m;[].forEach.call(document.querySelectorAll('.chips button'),function(b){b.className=b.dataset.m===sel?'on':''})}
+else if(a==='chip'){sel=sel===t.dataset.m?'-':t.dataset.m;$('chips').innerHTML=chips();hint()}
+else if(a==='qa'){$('fa').value=fmt(+t.dataset.v);ntouch=true;hint()}
 else if(a==='sync'){CFG.db=$('sdb').value.trim().replace(/\/+$/,'');PIN=$('spin').value.trim();try{localStorage.setItem('wifi_nj_db',CFG.db);localStorage.setItem('wifi_nj_pin',PIN)}catch(x){}got=false;SY='menghubungkan…';conn();render()}
 else if(a==='hist')hist(t.dataset.i);else if(a==='acc')accSheet();
-else if(a==='quick'){var qc=cust(edit);S.lm=S.lm||'t';S.pay[edit+'|'+cur]={m:S.lm,d:now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate()),a:qc.fee};save();closeS();render()}
+else if(a==='quick'){var qc=cust(edit);S.lm=S.lm||'t';applyPay(qc,cur,S.lm,now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate()),qc.fee);save();closeS();render()}
 else if(a==='exp')exp();
 else if(a==='out')logout();else if(a==='login')doLogin();else if(a==='vr')loadVisits();else if(a==='vc')clearVisits();
 else if(a==='cl')closeS();
 else if(a==='cp'){var x=S.acc[t.dataset.i];copy(x.n.replace(/-/g,''),t)}
-else if(a==='bill'){var l=S.cust.filter(function(c){return !paid(pay(c.id))});copy('*TAGIHAN WIFI NORTH JOENSTONE – '+ml(cur).toUpperCase()+'*\nBelum bayar:\n'+l.map(function(c,i){return (i+1)+'. '+c.name+' – '+rp(c.fee)}).join('\n')+'\n\nPaling lambat tgl 10.\nTransfer ke:\n'+accTxt(),t)}
-else if(a==='sv'){var n=$('fn').value.trim().toUpperCase();if(!n)return;var f=+$('ff').value||S.fee,ph=$('fp').value.trim();
-if(!edit){S.cust.push({id:'c'+Date.now(),name:n,fee:f,phone:ph,ip:$('fi').value.trim(),rnd:$('fr').checked})}else{var c=cust(edit);c.name=n;c.fee=f;c.phone=ph;c.ip=$('fi').value.trim();c.rnd=$('fr').checked;var k=edit+'|'+cur;if(sel!=='-'&&sel!=='g')S.lm=sel;if(sel==='-')delete S.pay[k];else S.pay[k]={m:sel,d:sel==='g'?'':$('fdt').value,a:sel==='g'?0:(+$('fa').value||f)}}
+else if(a==='bill'){var l=S.cust.filter(function(c){return !paid(pay(c.id))});copy('*TAGIHAN WIFI NORTH JOENSTONE – '+ml(cur).toUpperCase()+'*\nBelum bayar:\n'+l.map(function(c,i){return (i+1)+'. '+c.name+' – '+rp(c.fee-(hasM(pay(c.id))?pay(c.id).a:0))}).join('\n')+'\n\nPaling lambat tgl 10.\nTransfer ke:\n'+accTxt(),t)}
+else if(a==='sv'){var n=$('fn').value.trim().toUpperCase();if(!n){err('⚠ Nama wajib diisi');return}var f=num($('ff').value)||S.fee,ph=$('fp').value.trim();
+if(edit){var na=num($('fa').value);if(sel==='-'&&ntouch){err('⚠ Pilih pembayaran via apa dulu (Tunai / BCA / BRI / SeaBank / Shopee)',1);return}if(sel!=='-'&&sel!=='g'&&!na){err('⚠ Isi nominal dulu');return}}
+if(!edit){S.cust.push({id:'c'+Date.now(),name:n,fee:f,phone:ph,ip:$('fi').value.trim(),rnd:$('fr').checked})}else{var c=cust(edit);c.name=n;c.fee=f;c.phone=ph;c.ip=$('fi').value.trim();c.rnd=$('fr').checked;var k=edit+'|'+cur;if(sel!=='-'&&sel!=='g')S.lm=sel;applyPay(c,cur,sel,sel==='g'?'':$('fdt').value,num($('fa').value)||f)}
 save();closeS();render()}
 else if(a==='dc'){if(confirm('Hapus pelanggan ini beserta riwayatnya?')){S.cust=S.cust.filter(function(x){return x.id!==edit});Object.keys(S.pay).forEach(function(k){if(k.indexOf(edit+'|')===0)delete S.pay[k]});save();closeS();render()}}
 else if(a==='sa'){var o={b:$('ab').value.trim(),n:$('an').value.trim(),o:$('ao').value.trim()};if(!o.b||!o.n)return;if(edit==null)S.acc.push(o);else S.acc[edit]=o;save();closeS();render()}
 else if(a==='da'){S.acc.splice(edit,1);save();closeS();render()}
 else if(a==='bk')copy(JSON.stringify(S),t);
 else if(a==='rest'){try{var d=JSON.parse($('rs').value);if(!d.cust||!d.pay)throw 0;if(confirm('Ganti semua data dengan backup ini?')){S=d;save();render();t.textContent='Berhasil dipulihkan ✓'}}catch(x){t.textContent='Data tidak valid'}}});
-document.addEventListener('change',function(e){if(e.target.id==='hide'){S.hide=e.target.checked;save()}if(e.target.id==='ipb'){S.ipBase=e.target.value.trim();save()}if(e.target.id==='fee'){S.fee=+e.target.value||60000;save()}});
+document.addEventListener('change',function(e){if(e.target.id==='hide'){S.hide=e.target.checked;save()}if(e.target.id==='ipb'){S.ipBase=e.target.value.trim();save()}if(e.target.id==='fee'){S.fee=num(e.target.value)||60000;save()}});
 
 var TOK='',TEXP=0,PWD='',VS=null,VERR='',idleT,hidAt=0,tp=[];
 function db(){return CFG.db.replace(/\/+$/,'')}
