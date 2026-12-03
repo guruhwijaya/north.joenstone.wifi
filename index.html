@@ -7,7 +7,7 @@
 <meta property="og:site_name" content="Iuran WiFi NJ">
 <meta property="og:title" content="Iuran WiFi North Joenstone">
 <meta property="og:description" content="Cek status pembayaran dan nomor rekening iuran WiFi bulan ini.">
-<meta property="og:image" content="https://guruhwijaya.github.io/north.joenstone.wifi/thumbnail.png?v=53b5bc2b">
+<meta property="og:image" content="https://guruhwijaya.github.io/north.joenstone.wifi/thumbnail.png?v=7a4f6178">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -339,8 +339,13 @@ h+='<div class="card"><h4 style="margin-top:0">Backup &amp; Restore</h4><p style
 if(tab==='v')h+=visHtml();
 $('main').innerHTML=h}
 function chips(){return Object.keys(M).filter(function(k){return k!=='-'}).map(function(k){return '<button data-a="chip" data-m="'+k+'" style="--c:'+(k==='t'?'var(--tx)':M[k][1])+'" class="'+(k==='t'?'tn ':'')+(k===sel?'on':'')+'">'+(k===sel?'✓ ':'')+M[k][0]+'</button>'}).join('')}
-function sheet(h){$('sh').innerHTML=h;$('ov').style.display='flex'}
-function closeS(){$('ov').style.display='none'}
+var shPush=false,popIgn=0;
+function sheet(h){$('sh').innerHTML=h;$('ov').style.display='flex';if(!shPush){try{history.pushState({sh:1},'');shPush=true}catch(e){}}}
+function closeS(){$('ov').style.display='none';if(shPush){shPush=false;popIgn++;try{history.back()}catch(e){popIgn--}}}
+window.addEventListener('popstate',function(e){if(popIgn>0){popIgn--;if(shPush&&$('ov').style.display==='flex'){try{history.pushState({sh:1},'')}catch(x){}}return}
+if($('ov').style.display==='flex'){$('ov').style.display='none';shPush=false;return}
+var st=e.state||{},nt=EDIT&&st.tab?st.tab:'t';if(nt!==tab){tab=nt;render();if(tab==='v')loadVisits()}});
+try{history.replaceState({tab:'t'},'')}catch(e){}
 function openC(id){edit=id;ntouch=false;var c=id?cust(id):{name:'',fee:S.fee,phone:''},p=id?pay(id):null;sel=p?p.m:'-';
 var dv=p&&p.d?p.d:now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
 var h='<h3>'+(id?esc(c.name):'Pelanggan baru')+'</h3>';
@@ -352,7 +357,7 @@ sheet(h);hint()}
 function openA(i){edit=i;var a=i==null?{b:'',n:'',o:''}:S.acc[i];pendLogo=a.l||'';sheet('<h3>'+(i==null?'Rekening baru':'Edit rekening')+'</h3><label>Bank / platform</label><input id="ab" value="'+esc(a.b)+'" placeholder="BCA, BRI, SeaBank, Shopee..."><label>Nomor</label><input id="an" value="'+esc(a.n)+'"><label>Atas nama (opsional)</label><input id="ao" value="'+esc(a.o)+'"><label>Logo bank (opsional)</label><div style="display:flex;align-items:center;gap:10px"><div id="lp"></div><button class="sm" data-a="lup" type="button">Pilih logo</button><button class="sm" data-a="ldel" type="button">Hapus</button></div><input type="file" id="lf" accept="image/*" style="display:none"><div class="btns">'+(i==null?'':'<button class="del" data-a="da">Hapus</button>')+'<button data-a="cl">Batal</button><button class="pri" data-a="sa">Simpan</button></div>');lgPrev()}
 document.addEventListener('click',function(e){var t=e.target.closest('[data-a]');if(!t){if(e.target.id==='ov')closeS();return}var a=t.dataset.a;if(!EDIT&&a!=='mv'&&a!=='tab'&&a!=='cp'&&a!=='hist'&&a!=='acc'&&a!=='qr'&&a!=='cl'&&a!=='login')return;
 if(a==='mv'){var p=cur.split('-'),d=new Date(+p[0],+p[1]-1+ +t.dataset.n,1);cur=d.getFullYear()+'-'+pad(d.getMonth()+1);render()}
-else if(a==='tab'){tab=t.dataset.v;render();if(tab==='v')loadVisits()}
+else if(a==='tab'){var ot=tab;tab=t.dataset.v;if(tab!==ot){try{history.pushState({tab:tab},'')}catch(x){}}render();if(tab==='v')loadVisits()}
 else if(a==='st'||a==='ed')openC(t.dataset.i);
 else if(a==='new')openC(null);else if(a==='na')openA(null);else if(a==='ea')openA(+t.dataset.i);
 else if(a==='chip'){sel=sel===t.dataset.m?'-':t.dataset.m;$('chips').innerHTML=chips();hint()}
