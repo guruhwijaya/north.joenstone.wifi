@@ -40,6 +40,7 @@ jobs:
           *{font-family:Roboto,sans-serif!important}
           body>:not(.wrap),.wrap>:not(#main),#main>:not(#rows){display:none!important}
           html,body{background:#f5f1ea!important}
+          body::after{display:none!important}
           body{max-width:none!important;margin:0!important;padding:0!important}
           .wrap{margin:0!important;padding:0!important}
           #rows{display:grid!important;grid-auto-flow:column;gap:5.5px 6px;
